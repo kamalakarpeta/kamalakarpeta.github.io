@@ -1,10 +1,7 @@
 ---
 layout: default
 title: "Kamalakar Peta | Staff Data Engineer · Modern Data Stack (Databricks · dbt · Airflow)"
-description: "Staff-level Data Engineer — 11+ years building large-scale, governed data pipelines on Databricks, dbt, Airflow, PySpark and SQL for analytics and data-science teams."
-email: kamalakarpeta@outlook.com
-phone: "+91 9494 4560 94"
-location: "Bangalore, India"
+description: "Staff Data Engineer with 12+ years building governed Lakehouse platforms on Databricks (AWS), dbt, Airflow, PySpark and SQL for financial-services analytics."
 ---
 
 <!-- ===== HERO SECTION ===== -->
@@ -14,10 +11,10 @@ location: "Bangalore, India"
     <h1>Modern Data Stack<br>at <span class="highlight">Enterprise Scale</span></h1>
     <p class="hero-stack">Databricks &bull; dbt &bull; Airflow &bull; PySpark &bull; SQL</p>
     <p class="hero-subtitle">
-      Staff-level Data Engineer with 11+ years building and owning large-scale data pipelines across four global
-      financial-data firms. I work across Databricks, dbt, Airflow, PySpark and SQL &mdash; designing platform
-      architecture, treating data quality as a first-class concern, and making governed data genuinely self-serve
-      for analytics and data-science teams.
+      Staff Data Engineer with 12+ years on high-volume data platforms at Moody's, FactSet, Franklin Templeton and
+      S&amp;P Global. For the last 4+ years I've run production Lakehouses on Databricks (AWS): Medallion and Kimball
+      models, dbt transformations, Airflow on MWAA, Terraform-driven CI/CD, and keyless cross-cloud access between
+      AWS S3 and Microsoft Fabric.
     </p>
     <div class="hero-cta">
       <a href="https://www.linkedin.com/in/kamalakarpeta/" class="btn btn-primary" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> Connect on LinkedIn</a>
@@ -41,23 +38,23 @@ location: "Bangalore, India"
   <div class="impact-grid fade-in">
     <div class="impact-item">
       <div class="impact-icon"><i class="fas fa-sitemap"></i></div>
-      <h3>Pipeline Architecture</h3>
-      <p>Own ingestion and transformation end-to-end on Databricks, conforming heterogeneous sources into a single trusted schema &mdash; fault-tolerant PySpark where schemas demand it, config-driven dbt models where they don't.</p>
+      <h3>Lakehouse Architecture</h3>
+      <p>Multi-domain Medallion platforms on Databricks (AWS) and PySpark, with Kimball-style Gold models and semantic layers built alongside the BI teams who use them.</p>
     </div>
     <div class="impact-item">
       <div class="impact-icon"><i class="fas fa-check-double"></i></div>
-      <h3>Data Quality &amp; Observability</h3>
-      <p>Validation gates as a first-class concern &mdash; dbt tests, DLT expectations and Great Expectations &mdash; plus quarantine flows for bad records and end-to-end lineage, so issues are traceable instead of argued about.</p>
+      <h3>dbt + Airflow Delivery</h3>
+      <p>Airflow DAGs on MWAA trigger and watch Databricks jobs. dbt handles the modular SQL and the data-quality tests, so Silver and Gold arrive tested, not just loaded.</p>
     </div>
     <div class="impact-item">
-      <div class="impact-icon"><i class="fas fa-chart-pie"></i></div>
-      <h3>Cost Discipline</h3>
-      <p>Treat platform cost as an engineering outcome, not a bill. Workload profiling and autoscaling tuning across environments, with delivery SLAs held steady while spend comes down.</p>
+      <div class="impact-icon"><i class="fas fa-shield-alt"></i></div>
+      <h3>Governance as Code</h3>
+      <p>Security groups, S3 external locations and workspace settings provisioned through Terraform and pull requests. Least-privilege RBAC, and every change has an audit trail.</p>
     </div>
     <div class="impact-item">
       <div class="impact-icon"><i class="fas fa-sync-alt"></i></div>
-      <h3>CI/CD for Data</h3>
-      <p>Standardized deployment with Databricks Asset Bundles and GitHub Actions, so pipelines ship through a consistent, reviewable dev&thinsp;&rarr;&thinsp;prod path instead of relying on tribal knowledge.</p>
+      <h3>Standards &amp; AI-Assisted Delivery</h3>
+      <p>Shared CI/CD deployment patterns across squads, plus AI-assisted workflows (Databricks Genie Code, Claude Code with MCP) to speed up pipeline work without lowering the review bar.</p>
     </div>
   </div>
 </section>
@@ -85,13 +82,13 @@ location: "Bangalore, India"
     <div class="gallery-card fade-in">
       <img src="{{ '/assets/images/gallery/fabric-endtoend.png' | relative_url }}" alt="Microsoft Fabric End-to-End" class="gallery-card-img" onerror="this.src='https://via.placeholder.com/600x300/1e293b/8b5cf6?text=Fabric+End-to-End'">
       <div class="gallery-card-body">
-        <h3>Microsoft Fabric End-to-End Pipeline</h3>
-        <p>A governed Gold layer surfaced via OneLake and Direct Lake in Microsoft Fabric &mdash; delivering near-real-time BI to stakeholders without duplicating the curated data.</p>
+        <h3>Keyless Cross-Cloud: Fabric &harr; AWS S3</h3>
+        <p>OIDC Workload Identity Federation between Microsoft Fabric and AWS S3, with OneLake shortcuts on top. Fabric reads the Lakehouse in place: no data copies and no static credentials to rotate.</p>
         <div class="gallery-card-tags">
           <span class="tag">Microsoft Fabric</span>
-          <span class="tag">OneLake</span>
-          <span class="tag">Direct Lake</span>
-          <span class="tag">Gold layer</span>
+          <span class="tag">OneLake shortcuts</span>
+          <span class="tag">OIDC federation</span>
+          <span class="tag">AWS S3</span>
         </div>
       </div>
     </div>
@@ -99,10 +96,10 @@ location: "Bangalore, India"
       <img src="{{ '/assets/images/gallery/dbt-airflow-pipelines.png' | relative_url }}" alt="dbt and Airflow Standardized Pipelines" class="gallery-card-img" onerror="this.src='https://via.placeholder.com/600x300/1e293b/3b82f6?text=dbt+%2B+Airflow+Pipelines'">
       <div class="gallery-card-body">
         <h3>dbt + Airflow Standardized Pipelines</h3>
-        <p>Config-driven transformations and orchestrated DAGs &mdash; the separation I apply in practice between runtime-schema-driven PySpark and repeatable dbt models, all tested through parity checks.</p>
+        <p>Airflow (MWAA) DAGs that trigger and monitor Databricks jobs, paired with modular dbt models and automated tests that gate the Silver and Gold layers.</p>
         <div class="gallery-card-tags">
           <span class="tag">dbt</span>
-          <span class="tag">Airflow</span>
+          <span class="tag">Airflow (MWAA)</span>
           <span class="tag">PySpark</span>
           <span class="tag">Databricks</span>
         </div>
@@ -128,7 +125,7 @@ location: "Bangalore, India"
 <section class="section" id="timeline">
   <div class="section-header fade-in">
     <h2>Professional Path</h2>
-    <p>Eleven years owning data platforms end-to-end across four global financial-data firms</p>
+    <p>Twelve years on financial data, from SQL curation to production Lakehouses</p>
   </div>
   <div class="timeline">
     <p class="timeline-disclaimer"><i class="fas fa-circle-info"></i> Scopes below are described in general terms &mdash; volumes, team sizes and internal project names are intentionally omitted.</p>
@@ -141,12 +138,12 @@ location: "Bangalore, India"
         <h3>Assistant Director, Data Engineer <span class="timeline-level">Staff-level IC</span></h3>
         <h4>Moody's</h4>
         <ul class="timeline-points">
-          <li>Own ingestion and transformation end-to-end for a large financial data platform on Databricks, conforming many heterogeneous global sources into a single trusted schema.</li>
-          <li>Led the migration of legacy PySpark pipelines onto a standardized <strong>dbt + PySpark</strong> stack orchestrated by <strong>Airflow</strong>, with automated value-parity checks comparing old and new outputs.</li>
-          <li>Built the team's <strong>data-quality and observability framework</strong> &mdash; validation gates, quarantine flows and Unity Catalog lineage &mdash; and set <strong>CI/CD for data</strong> with Databricks Asset Bundles and GitHub Actions.</li>
-          <li>Made the design call to separate runtime-schema-driven jobs (PySpark) from config-driven models (dbt) &mdash; a classification standard that keeps transformation logic testable and maintainable.</li>
-          <li>Published documented, event-driven data outputs and self-serve datasets consumed by several downstream analytics and data-science teams, and extended a governed Gold layer to Microsoft Fabric (Direct Lake) for near-real-time BI without duplication.</li>
-          <li>Provide technical direction and mentorship across the team, reviewing code to hold data-modeling and pipeline standards, and delivered the team's first <strong>GenAI proof-of-concept</strong> (RAG on Mosaic AI Vector Search) as a reference pattern for future AI/ML work.</li>
+          <li>Designed and scaled multi-domain <strong>Medallion</strong> (Bronze/Silver/Gold) platforms on <strong>Databricks (AWS)</strong> and PySpark, feeding enterprise BI and financial analytics.</li>
+          <li>Built production DAGs in <strong>Airflow (AWS MWAA)</strong> that trigger and monitor Databricks jobs, paired with modular <strong>dbt</strong> models and automated data-quality tests for the Silver and Gold layers.</li>
+          <li>Moved Databricks security groups, S3 external locations and workspace governance into <strong>Terraform</strong> with pull-request review: least-privilege RBAC, and every change auditable.</li>
+          <li>Set up keyless <strong>OIDC Workload Identity Federation</strong> between Microsoft Fabric and AWS S3, with OneLake shortcuts, so Fabric reads Lakehouse data in place with no static credentials.</li>
+          <li>Designed Kimball-style Gold dimensional models, including Jira Service Management and Salesforce analytics pipelines, and the semantic layers behind executive reporting, working directly with the BI teams.</li>
+          <li>Standardized CI/CD deployment patterns across squads and brought AI-assisted development (Databricks Genie Code, Claude Code with MCP integrations) into day-to-day pipeline work.</li>
         </ul>
       </div>
     </div>
@@ -156,13 +153,12 @@ location: "Bangalore, India"
       <div class="timeline-dot"></div>
       <div class="timeline-content">
         <span class="timeline-date">Feb 2019 &ndash; Jan 2022 &bull; Hyderabad, India</span>
-        <h3>Senior Data Engineer <span class="timeline-level">Product Specialist II</span></h3>
+        <h3>Product Specialist II</h3>
         <h4>FactSet Research Systems</h4>
         <ul class="timeline-points">
-          <li>Built high-throughput market-data pipelines on <strong>Apache Spark</strong> and AWS (EC2, S3, Redshift), provisioned via <strong>Terraform</strong>, delivering reliable pricing data to client-facing products.</li>
-          <li>Designed and shipped a data-quality web app applying <strong>unsupervised outlier detection</strong> to spot-rate data, catching pricing anomalies before client delivery.</li>
-          <li>Automated analytics workflows over vendor APIs, eliminating substantial recurring manual effort and turning ad-hoc product requests into self-serve pipelines.</li>
-          <li>Partnered with the product team to build repeatable usage-data pipelines, reducing delivery turnaround time.</li>
+          <li>Built and maintained <strong>Python</strong> and <strong>SQL</strong> ingestion and transformation workflows for high-volume institutional market and fundamental datasets.</li>
+          <li>Worked with product and engineering to turn complex financial domain rules into standardized, low-latency data feeds and client-ready analytics schemas.</li>
+          <li>Tuned heavy SQL and automated validation across multi-terabyte financial repositories, cutting delivery latency and production incidents.</li>
         </ul>
       </div>
     </div>
@@ -172,12 +168,11 @@ location: "Bangalore, India"
       <div class="timeline-dot"></div>
       <div class="timeline-content">
         <span class="timeline-date">Feb 2017 &ndash; Feb 2019 &bull; Hyderabad, India</span>
-        <h3>Data Engineer <span class="timeline-level">Research Analyst</span></h3>
+        <h3>Research Analyst</h3>
         <h4>Franklin Templeton Investments</h4>
         <ul class="timeline-points">
-          <li>Built ETL frameworks and data-warehousing solutions powering investment analytics and portfolio-management systems.</li>
-          <li>Designed <strong>dimensional data marts (star schema)</strong> giving research analysts and portfolio managers consistent, point-in-time datasets.</li>
-          <li>Automated recurring research workflows in Python and SQL, improving data freshness and freeing analyst time for higher-value work.</li>
+          <li>Automated Python and SQL extraction, cleansing and transformation pipelines for portfolio research and asset-class analytics.</li>
+          <li>Pulled scattered market feeds into structured relational views, replacing manual spreadsheet work and shortening research turnaround.</li>
         </ul>
       </div>
     </div>
@@ -187,12 +182,11 @@ location: "Bangalore, India"
       <div class="timeline-dot"></div>
       <div class="timeline-content">
         <span class="timeline-date">Oct 2014 &ndash; Jan 2017 &bull; Hyderabad, India</span>
-        <h3>Data Engineer <span class="timeline-level">Data Researcher II</span></h3>
+        <h3>Data Researcher II</h3>
         <h4>S&amp;P Global <span class="timeline-muted">(via Genpact)</span></h4>
         <ul class="timeline-points">
-          <li>Built Python and SQL pipelines aggregating and normalizing multi-vendor pricing for US structured-finance securities into a single source for the pricing desk.</li>
-          <li>Automated structured-products operations and vendor feeds, improving processing turnaround time.</li>
-          <li>Established early data-quality and reconciliation checks that improved pricing accuracy and downstream trust.</li>
+          <li>Queried, reconciled and validated large corporate and market datasets in <strong>SQL</strong> &mdash; where my grounding in financial data governance and schema integrity comes from.</li>
+          <li>Built repeatable validation checks and normalization rules across global company filings so downstream institutional data products stayed accurate.</li>
         </ul>
       </div>
     </div>
@@ -212,7 +206,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2014</span>
         <h3>Structured Finance Pricing Pipeline</h3>
-        <h4>Python 2.7 · SQL — Data Engineer</h4>
+        <h4>Python 2.7 · SQL</h4>
         <p>Aggregated and normalized real-time vendor pricing for US structured finance securities into one consistent store for the pricing desk.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/structured-finance-pricing-pipeline-python-sql" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -222,7 +216,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2016</span>
         <h3>Market Data Pipeline &amp; Feature Platform</h3>
-        <h4>Python · pandas — Data Engineer</h4>
+        <h4>Python · pandas</h4>
         <p>Conformed multi-vendor market data into analysis-ready, point-in-time feature tables serving analysts and data scientists.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/market-performance-analytics-python-ml" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -232,7 +226,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2018</span>
         <h3>Error Telemetry Pipeline (DE for ML)</h3>
-        <h4>Python · NLP — Data Engineer &rarr; Senior Data Engineer</h4>
+        <h4>Python · NLP</h4>
         <p>Built the ingestion, feature-engineering and train/serve-parity pipeline feeding downstream error-prediction and root-cause models.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/predictive-error-rca-ml-nlp" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -242,7 +236,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2019</span>
         <h3>Yield Curve Outlier Detection</h3>
-        <h4>AWS · Streamlit · Terraform — Senior Data Engineer</h4>
+        <h4>AWS · Streamlit · Terraform</h4>
         <p>First cloud build: a deployed data-quality tool for yield-curve validation, provisioned on AWS (EC2/S3/Redshift) with Infrastructure as Code.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/yield-curve-outlier-detection-aws-streamlit" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -252,7 +246,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2021</span>
         <h3>Platform Usage Analytics</h3>
-        <h4>Azure (ADF · Synapse · ADLS Gen2) · Power BI — Senior Data Engineer</h4>
+        <h4>Azure (ADF · Synapse · ADLS Gen2) · Power BI</h4>
         <p>Orchestrated an Azure data platform with a zoned lake and star schema, serving always-current self-service BI to stakeholders.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/platform-usage-analytics-azure-powerbi" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -262,7 +256,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2022</span>
         <h3>Customs &amp; Trade Analytics Lakehouse</h3>
-        <h4>Databricks · PySpark · Delta · Unity Catalog — Assistant Director, Data Engineer (Staff-level IC)</h4>
+        <h4>Databricks · PySpark · Delta · Unity Catalog</h4>
         <p>My own build: a medallion architecture for large-scale international-trade analytics on Databricks &mdash; the lakehouse patterns I work with daily, reproduced end-to-end in public.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/customs-trade-analytics-databricks-pyspark" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -272,7 +266,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2023</span>
         <h3>Grant Data Integration Pipeline</h3>
-        <h4>Databricks · Delta · Great Expectations — Assistant Director, Data Engineer (Staff-level IC)</h4>
+        <h4>Databricks · Delta · Great Expectations</h4>
         <p>End-to-end automated integration with data quality as a first-class concern — validation gates, quarantine and a reusable ingestion template.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/grant-data-integration-databricks-pipeline" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -281,9 +275,9 @@ location: "Bangalore, India"
       <div class="timeline-dot"></div>
       <div class="timeline-content">
         <span class="timeline-date">2025</span>
-        <h3>Financial Research RAG</h3>
-        <h4>Databricks GenAI · Mosaic AI Vector Search · MLflow — Assistant Director, Data Engineer (Staff-level IC)</h4>
-        <p>My exploration of retrieval-augmented generation over financial research &mdash; prototyping grounded, cited retrieval on Databricks Mosaic AI Vector Search, the reference pattern behind my move into Data &amp; AI Engineering.</p>
+        <h3>Governed Financial Document RAG Platform</h3>
+        <h4>Auto Loader · Unity Catalog · AWS Bedrock · Databricks Vector Search · MLflow</h4>
+        <p>An incremental Lakehouse RAG pipeline over SEC filings. Auto Loader lands them in Unity Catalog Delta tables with Change Data Feed on, so only changed rows get re-embedded (AWS Bedrock) and synced to Databricks Vector Search. Retrieval is hybrid (semantic + BM25), filtered by RBAC metadata, and scored with MLflow RAG evaluation.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/financial-research-rag-databricks-genai" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
     </div>
@@ -292,7 +286,7 @@ location: "Bangalore, India"
       <div class="timeline-content">
         <span class="timeline-date">2026 &middot; Present</span>
         <h3>Enterprise Lakehouse on Microsoft Fabric</h3>
-        <h4>Microsoft Fabric · OneLake · Direct Lake — Assistant Director, Data Engineer (Staff-level IC)</h4>
+        <h4>Microsoft Fabric · OneLake · Direct Lake</h4>
         <p>A unified Fabric lakehouse serving BI (Direct Lake), analysts (SQL) and data science from one governed Gold layer — showing the same architecture delivered on a second cloud platform.</p>
         <a class="timeline-link" href="https://github.com/kamalakarpeta/enterprise-lakehouse-microsoft-fabric" target="_blank" rel="noopener">View repository &rarr;</a>
       </div>
@@ -455,6 +449,9 @@ location: "Bangalore, India"
       <div class="tech-items">
         <span class="tech-item">Databricks</span>
         <span class="tech-item">Unity Catalog</span>
+        <span class="tech-item">External Locations</span>
+        <span class="tech-item">Auto Loader</span>
+        <span class="tech-item">Change Data Feed</span>
         <span class="tech-item">Delta Lake</span>
         <span class="tech-item">Databricks Workflows</span>
         <span class="tech-item">Databricks Asset Bundles</span>
@@ -489,7 +486,10 @@ location: "Bangalore, India"
       <div class="tech-items">
         <span class="tech-item">Databricks Asset Bundles</span>
         <span class="tech-item">GitHub Actions</span>
+        <span class="tech-item">PR-based workflows</span>
         <span class="tech-item">Terraform (IaC)</span>
+        <span class="tech-item">Docker</span>
+        <span class="tech-item">Git</span>
       </div>
     </div>
     <div class="techstack-category fade-in">
@@ -501,27 +501,35 @@ location: "Bangalore, India"
         <span class="tech-item">MWAA</span>
         <span class="tech-item">Lambda</span>
         <span class="tech-item">IAM</span>
+        <span class="tech-item">Bedrock</span>
         <span class="tech-item">Redshift</span>
-        <span class="tech-item">Microsoft Azure</span>
+        <span class="tech-item">Azure (ADLS Gen2, Key Vault)</span>
         <span class="tech-item">Microsoft Fabric</span>
-        <span class="tech-item">OneLake</span>
+        <span class="tech-item">OneLake &amp; Shortcuts</span>
+        <span class="tech-item">OIDC Workload Identity Federation</span>
         <span class="tech-item">Direct Lake</span>
       </div>
     </div>
     <div class="techstack-category fade-in">
       <h3><i class="fas fa-project-diagram"></i> Data Modeling</h3>
       <div class="tech-items">
-        <span class="tech-item">Dimensional (star schema)</span>
-        <span class="tech-item">Canonical modeling</span>
         <span class="tech-item">Medallion (Bronze/Silver/Gold)</span>
-        <span class="tech-item">Data contracts</span>
+        <span class="tech-item">Kimball dimensional modeling</span>
+        <span class="tech-item">Star schema</span>
+        <span class="tech-item">SCD Type 2</span>
+        <span class="tech-item">Semantic models (Power BI)</span>
+        <span class="tech-item">Data governance &amp; RBAC</span>
       </div>
     </div>
     <div class="techstack-category fade-in">
       <h3><i class="fas fa-robot"></i> Data &amp; AI Engineering</h3>
       <div class="tech-items">
-        <span class="tech-item">Mosaic AI Vector Search</span>
-        <span class="tech-item">RAG patterns</span>
+        <span class="tech-item">Databricks Vector Search</span>
+        <span class="tech-item">AWS Bedrock embeddings</span>
+        <span class="tech-item">Hybrid search (semantic + BM25)</span>
+        <span class="tech-item">MLflow RAG evaluation</span>
+        <span class="tech-item">Databricks Genie Code</span>
+        <span class="tech-item">Claude Code + MCP</span>
         <span class="tech-item">Isolation Forest</span>
         <span class="tech-item">Apache Kafka</span>
       </div>
@@ -545,20 +553,19 @@ location: "Bangalore, India"
       <h3>Kamalakar Peta</h3>
       <p class="about-role">Staff Data Engineer &mdash; Modern Data Stack (Databricks &bull; dbt &bull; Airflow)</p>
       <p>
-        I'm a Staff-level Data Engineer with 11+ years building and owning large-scale data pipelines across four global
-        financial-data firms &mdash; Moody's, FactSet, Franklin Templeton and S&amp;P Global. My focus areas are data
-        pipeline architecture, distributed data processing, orchestration, data quality &amp; observability, and CI/CD for data.
+        I'm a Staff Data Engineer with 12+ years in financial data &mdash; Moody's, FactSet, Franklin Templeton and
+        S&amp;P Global. I started out reconciling filings in SQL, and today I run production Lakehouses on Databricks.
+        Python, SQL and PySpark are still where I spend most of my day.
       </p>
       <p>
-        At Moody's I own ingestion and transformation for a Databricks platform at enterprise scale. I've led the migration
-        of legacy PySpark pipelines onto a standardized dbt + PySpark stack orchestrated by Airflow, built the team's
-        data-quality and observability framework, and treated platform cost as an engineering outcome rather than a bill to be paid.
+        At Moody's I've spent the last four years on multi-domain Medallion platforms on Databricks (AWS): dbt models and
+        tests, Airflow on MWAA, Terraform-managed governance, and Kimball Gold layers that BI teams build reports on.
+        I also set up keyless OIDC federation so Microsoft Fabric can read our S3 data in place.
       </p>
       <p>
-        I'm at my best in the grey zone between platform and practice &mdash; setting standards a team actually reuses, reviewing
-        code, and mentoring engineers. I collaborate closely with analytics and data-science colleagues to make governed data
-        genuinely self-serve, and recently delivered a retrieval-augmented generation proof-of-concept as a reference pattern
-        for the team's future AI/ML work.
+        A lot of my job is turning messy financial-data requirements into something compliant that people can self-serve,
+        and then writing the standard down so other squads reuse it. I write hands-on architecture guides and mentor
+        engineers on Lakehouse patterns, Databricks, PySpark, dbt, Airflow, Terraform and CI/CD.
       </p>
       <p>
         I keep this site deliberately general. It shares architecture patterns, technical reasoning and personal projects
@@ -571,7 +578,7 @@ location: "Bangalore, India"
       </p>
       <div class="about-stats">
         <div class="stat-item">
-          <div class="stat-number">11+</div>
+          <div class="stat-number">12+</div>
           <div class="stat-label">Years Experience</div>
         </div>
         <div class="stat-item">
@@ -579,8 +586,8 @@ location: "Bangalore, India"
           <div class="stat-label">Global Financial-Data Firms</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number">3</div>
-          <div class="stat-label">Clouds Shipped On</div>
+          <div class="stat-number">4+</div>
+          <div class="stat-label">Years on Databricks in Production</div>
         </div>
       </div>
     </div>
@@ -598,7 +605,7 @@ location: "Bangalore, India"
       <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
       <div class="education-body">
         <span class="education-meta">2007 &ndash; 2011</span>
-        <h3>B-Tech, Computer Science &amp; Engineering</h3>
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
         <h4>JNTU Anantapur</h4>
       </div>
     </div>
@@ -607,7 +614,7 @@ location: "Bangalore, India"
       <div class="education-body">
         <span class="education-meta">2012 &ndash; 2014</span>
         <h3>MBA, Finance</h3>
-        <h4>Sri Venkateswara University</h4>
+        <h4>Sri Venkateswara University, Tirupati</h4>
       </div>
     </div>
   </div>
